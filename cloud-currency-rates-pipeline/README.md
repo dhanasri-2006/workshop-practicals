@@ -39,8 +39,7 @@ Deploy `index.mjs` to `currency-rates-etl` and execute test event `test1`. The f
 ### Step 4: Verify JSON Output Saved in Amazon S3
 Confirm that timestamped JSON files (`currency-rates-065352.json`, `currency-rates-065817.json`) were uploaded into `srushti-etl-bucket/2026/12/16/`.
 
-![S3 Bucket Output](screenshots/s3_output.jpeg)
-
+![alt text](image-3.png)
 ---
 
 ### Step 5: Verify Real-Time Email Notification
