@@ -1,2 +1,2 @@
 # mygitworkshop
-git workshop guyss
+git workshop everyone
