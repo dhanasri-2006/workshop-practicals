@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Random user generator</h1>
+    <button id="btn">get random user</button>
+    <div id="user">
+        <p>user details will appear</p>
+    </div>
+    <script>
+        let btn=document.getElementById("btn");
+        let user_details=document.getElementById("user");
+        btn.addEventListener("click",function(){
+            fetch("https://randomuser.me/api/").
+            then(function(response){
+                return(response.json())
+            }).then(function(data){
+                let user=data.results[0];
+                // console.log(data)
+                let fullname=user.name.title+user.name.first;
+                let gender=user.gender;
+                let mail=user.email;
+                user.innerHTML=`
+                <h3>user details</h3>
+                <p>fullname: ${fullname}</p>
+                <p>gender: ${gender}</p>
+                <p> email:${mail}</p>
+
+                `
+        
+            })
+            
+            
+            ;
+
+        })
+    </script>
+</body>
+</html>

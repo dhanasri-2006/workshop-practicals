@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./sess10.js">
+</head>
+<body>
+    <!-- <h1 id="yo">Helloooo Pikachuuu</h1>
+    <p class="para1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, sapiente distinctio! Non quis a natus recusandae consequuntur itaque esse exercitationem sequi veniam nam aliquam fuga atque, suscipit sapiente officiis eius!</p>
+    <p class="para1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. At ipsa, dolorum pariatur mollitia ullam tempore eaque sunt atque necessitatibus officiis corporis quaerat similique sequi beatae natus impedit nulla labore nesciunt!</p>
+
+    <ul id="subject">
+        <li>phy</li>
+        <li>chem</li>
+        <li>maths</li>
+
+    </ul> -->
+    <button id="btn">Click me</button>
+    <br>
+    <p class="p">1. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex aspernatur rerum officia, sit accusamus a mollitia nesciunt, iusto possimus ut sed, beatae reiciendis natus nulla! Veniam optio excepturi temporibus corporis.</p>
+    <p  class="p"> 2. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum laboriosam eveniet commodi necessitatibus quis eligendi, quos maiores voluptate iure esse. Minus, quo. Minima numquam pariatur, vitae aspernatur temporibus excepturi inventore.</p>
+    <p  class="p"> 3. Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime dolor, quas perferendis magni qui, vel doloribus repudiandae eaque quo totam facere nemo praesentium repellendus! Sequi nulla vel vitae enim inventore?</p>
+    <Script>
+    let bttn=document.getElementById("btn");
+    bttn.addEventListener("click",function(){
+        const para=document.querySelectorAll("p");
+        para.forEach(function(i){
+            i.style.backgroundColor="pink";
+        })
+
+    })
+    btn.addEventListener("click",function(){
+     document.querySelector(".para1").innerHTML="mouseeee";
+     document.querySelector(".para1").style.backgroundColor
+="red";
+    })
+    btn.addEventListener("mouseout",function(){
+     document.querySelector(".para1").innerHTML="byeee";
+    })
+    </Script>
+</body>
+</html>

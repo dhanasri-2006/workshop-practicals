@@ -1,0 +1,102 @@
+/* .child{ */
+    /* background-color: aqua;
+    height: 100px;
+    width:100px; */
+    /* margin:40px; */
+    
+/* } */
+/* .parent{ */
+    /* background-color: blue;
+    display: flex;
+   justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 400px;
+    width: 400px;
+    gap:8px; */
+    
+/* } */
+/* p{
+    margin-left: 25px;
+} */
+ .main{
+    background-color: brown;
+    height: 400px;
+    width: 400px;
+    display: grid;
+    grid-template-columns: 80px 80px 50px;
+    gap:4px;
+    /* grid-template-columns: 25%  25%  25% 25%; */
+    animation-name: animation1;
+    animation-duration:3s ;
+    animation-iteration-count: 4;
+
+ }
+ .childu{
+    background-color:aquamarine;
+    height:50px;
+    width:50px;
+   
+ }
+body{
+    background-color: rgb(4, 255, 100);
+ }
+ /* @media (min-width:300px){
+   body{
+    background-color: rgb(17, 65, 255);
+   }
+ }
+
+@media (min-width:570px){
+body{
+background-color: pink;
+font-style: italic;
+}
+} */
+:root{
+    --primarycolor:red;
+    --secondarycolor:yellow;
+    --font-size:170px;
+    --font-family:arial
+}
+h1{
+    color:var(--primarycolor);
+}
+@media (max-width:600px){
+body{
+:root{
+    h1{
+        color:var(--secondarycolor);
+    }
+}
+}
+}
+@keyframes animation1 {
+    from {
+        background-color: yellow;
+    }
+    to{
+        background-color: pink;
+    }
+}
+.hvr-grow {
+    display: inline-block;
+    vertical-align: middle;
+    transform: translateZ(0);
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+    backface-visibility: hidden;
+    -moz-osx-font-smoothing: grayscale;
+    transition-duration: 0.3s;
+    transition-property: transform;
+}
+
+.hvr-grow:hover,
+.hvr-grow:focus,
+.hvr-grow:active {
+    transform: scale(1.1);
+}
+@keyframes identifier {
+    
+}
+
+

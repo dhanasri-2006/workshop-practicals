@@ -1,0 +1,27 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+     <button id="btn">Click me</button>
+    <br>
+    <p class="p">1. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex aspernatur rerum officia, sit accusamus a mollitia nesciunt, iusto possimus ut sed, beatae reiciendis natus nulla! Veniam optio excepturi temporibus corporis.</p>
+    <p  class="p"> 2. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum laboriosam eveniet commodi necessitatibus quis eligendi, quos maiores voluptate iure esse. Minus, quo. Minima numquam pariatur, vitae aspernatur temporibus excepturi inventore.</p>
+    <p  class="p"> 3. Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime dolor, quas perferendis magni qui, vel doloribus repudiandae eaque quo totam facere nemo praesentium repellendus! Sequi nulla vel vitae enim inventore?</p>
+    <Script>
+    let bttn=document.getElementById("btn");
+    bttn.addEventListener("click",function(){
+        let para=document.querySelectorAll("p");
+        let last_para=para[para.length-1];
+        last_para.remove();
+        // para.forEach(function(i){
+        //     i.style.backgroundColor="pink";
+        // })
+
+    })
+    </script>
+ </body>
+ </html>

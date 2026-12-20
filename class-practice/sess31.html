@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>HTML FORMS DEMO</h1>
+    <form action="/submit" >
+        <hr>
+        <label for="fname">first name</label>
+        <input type="text" id="fname" name="fname" placeholder="yo">
+        <br>
+        <label for="mname">middle name</label>
+        <input type="text" id="mname" name="mname" placeholder="no">
+        <br>
+        <label for="sname">surname</label>
+        <input type="text" id="sname" name="sname" placeholder="no">
+        <br>
+        <br>
+        <button type="submit" style="height: 200px; width: 200px;">submit</button >
+
+
+    </form>
+    <h2></h2>
+    <form action="" method="get"  >
+        <label for="user">name</label>
+        <input type="text" id="uname" name="user">
+        <br><br>
+        <label for="umail">email</label>
+        <input type="email" id="uemail" name="umail">
+        <br><br>
+        <label for="pass">password</label>
+        <input type="password" id="password" name="pass">
+        <br><br>
+        <label for="num">number</label>
+        <input type="number" id="unum" name="num">
+        <br><br>
+        <label for="url">url</label>
+        <input type="url" id="url" name="url">
+        <br><br>
+        <button type="submit">submit</button>
+    </form>
+    <hr>
+    <br>
+    <form action="" >
+        <label for="dob">DOB</label>
+        <input type="date" name="dob" id="dob">
+        <br><br>
+        <label for="time">preffered time</label>
+        <input type="time" name="time" id="time">
+        <br><br>
+        <label for="dtl">date time</label>
+        <input type="datetime-local" id="dtl" name="dtl">
+        <br><br>
+        <label for="month">month</label>
+        <input type="month" id="month" name="month">
+        <br>
+        <label for="week">week</label>
+        <input type="week" id="week" name="week">
+        <br><br>
+        <button type="submit"> submit</button>
+    </form>
+    <form action="">
+        <p>select you subs</p>
+        
+        <br>
+        <label for="interest">html</label>
+        <input type="checkbox" name="interest" value="html" id="interest-html">
+        <br>
+        <label for="interest">css</label>
+        
+        <input type="checkbox" name="interest" value="css" id="interest-css">
+        <br>
+        <label for="interest">js</label>
+        <input type="checkbox" name="interest" value="js" id="interest-js">
+        <label for="interest">gender</label>
+        <label for="gender">male</label>
+        <input type="radio" name="gender" value="male" id="m">
+        <label for="gender">female</label>
+        <input type="radio" name="gender" value="female" id="f">
+
+    </form>
+    <form action="">
+        <label for="">Select subject</label>
+        <select name="" id=""  required>
+        <option value="">select any</option>
+         <option value="html">html</option>
+         <option value="css">css</option>
+         <option value="js">js</option>
+         
+         
+         </select>
+         <br>
+         <br>
+         <button type="submit">submit</button>
+    </form>
+    <form action="">
+        <select name="technology" >
+            <optgroup label="Web Dev" >
+                <option value="html">Hyper Text Markup Lang</option>
+                <option value="js">Java Script</option>
+                <option value="css">Cascading Style Sheet</option>
+
+            </optgroup>
+            <optgroup label="Programming" >
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+                <option value="cpp">C Plus Plus</option>
+
+            </optgroup>
+            
+        </select>
+        <br>
+        <label for="f">feedback</label>
+        <br>
+        <textarea name="f" id="" rows="" cols="" placeholder="pls provide feedback" maxlength="50">
+                
+        </textarea>
+    </form>
+<form action="" enctype="multipart/form-data" >
+   <label for="">upload ur file</label>
+   <input type="file" accept=".png,.jpeg,.jpg"> 
+   <label for="">upload ur multiple files</label>
+   <input type="file" accept="image/*,.pdf"> 
+   <input type="color" id="" name="" value="#ff0000"> 
+   <input type="range" min="1" max="10" value="2">
+   <label for="">this is a disabled input</label>
+   <input type="text" id="" name="" value="xyz" disabled>
+   <label for="">this is a read only input</label>
+   <input type="text" id="" name="" value="abc" readonly>
+   </form>
+</body>
+</html>
