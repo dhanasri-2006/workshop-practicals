@@ -8,8 +8,8 @@ A serverless ETL (Extract, Transform, Load) pipeline built on AWS that fetches l
 
 ## AWS Services Used
 - **AWS Lambda (`currency-rates-etl`):** Executes the serverless ES module (`index.mjs`) on Node.js 24.x (Mumbai `ap-south-1`).
-- **Amazon S3 (`srushti-etl-bucket`):** Stores timestamped JSON files under `YYYY/MM/DD/currency-rates-HHMMSS.json`.
-- **Amazon SNS (`srushti-currency-rates`):** Standard topic in `ap-south-1` delivering email notifications.
+- **Amazon S3 (`dhanasri-etl-bucket`):** Stores timestamped JSON files under `YYYY/MM/DD/currency-rates-HHMMSS.json`.
+- **Amazon SNS (`dhanasri-currency-rates`):** Standard topic in `ap-south-1` delivering email notifications.
 - **AWS IAM (`currency-rates-etl-role-37s6x4pp`):** Execution role granting S3, SNS, Lambda, and custom inline `iam` permissions.
 
 ---
@@ -24,7 +24,7 @@ Attach `AmazonS3FullAccess`, `AmazonSNSFullAccess`, `AWSLambda_FullAccess`, `AWS
 ---
 
 ### Step 2: Create the Amazon SNS Topic & Confirm Email Subscription
-Create the standard SNS topic `srushti-currency-rates` in `ap-south-1`, add an Email subscription, and confirm it so its status reads **Confirmed**.
+Create the standard SNS topic `dhanasri-currency-rates` in `ap-south-1`, add an Email subscription, and confirm it so its status reads **Confirmed**.
 
 ![alt text](image-1.png)
 
@@ -45,7 +45,7 @@ Confirm that timestamped JSON files (`currency-rates-065352.json`, `currency-rat
 ### Step 5: Verify Real-Time Email Notification
 Confirm that Amazon SNS delivered the formatted INR exchange rates directly to the subscribed email inbox. The notification arrives from `no-reply@sns.amazonaws.com` with the subject **"Currency Rates pipeline"** and confirms successful execution of the ETL pipeline along with the latest USD, GBP, SGD, AED, and JPY rates against INR.
 
-![alt text](image-3.png)
+![alt text](image-3.png) 
 Sample contents saved in `sample-output.json`:
 
 ```json
